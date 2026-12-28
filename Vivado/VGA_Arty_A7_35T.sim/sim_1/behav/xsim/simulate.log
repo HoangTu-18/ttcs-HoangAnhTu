@@ -1,0 +1,7 @@
+Vivado Simulator 2019.2
+Time resolution is 1 ps
+PASS frame 0: HS=50400 VS=1600 DE=307200
+PASS frame 1: HS=50400 VS=1600 DE=307200
+PASS frame 2: HS=50400 VS=1600 DE=307200
+PASS: 1260000 pixel ticks, switching in both directions, reset
+$finish called at time : 49999478728 ps : File "C:/Users/Admin/Downloads/ttcs-hoanganhtu/VGA_Arty_A7_35T_JB_JC/fpga/tb_vga.sv" Line 105
